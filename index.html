@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Король: портфолио</title>
+<meta name="description" content="Портфолио Короля: приложения для Windows и Android, веб-сайты.">
+<meta property="og:title" content="Король: портфолио">
+<meta property="og:description" content="Портфолио Короля: приложения для Windows и Android, веб-сайты.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/avatar.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M8 46 L6 18 L22 32 L32 12 L42 32 L58 18 L56 46 Z"/><rect x="8" y="49" width="48" height="7" rx="2"/></svg>Король</a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Меню">Меню</button>
+  <nav>
+    <a href="index.html#about">Обо мне</a>
+    <a href="index.html#projects">Проекты</a>
+    <a href="cases.html">Кейсы</a>
+    <a href="index.html#contacts">Контакты</a>
+    <a class="btn fill" href="https://t.me/noname_danger" target="_blank" rel="noopener">Написать в TG</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" style="border:0"><div class="wrap">
+  <div>
+    <span class="eyebrow">Портфолио</span>
+    <h1>Привет, я <span class="gold">Король</span></h1>
+    <p class="lead">Делаю приложения, сайты и маленькие инструменты на Python, под Android и для браузера. Учусь, пробую и довожу идеи до работающего результата.</p>
+    <div class="cta">
+      <a class="btn fill" href="#projects">Смотреть проекты</a>
+      <a class="btn" href="https://t.me/noname_danger" target="_blank" rel="noopener">@noname_danger</a>
+    </div>
+  </div>
+  <div class="avatar">
+    <div class="ph"><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M8 46 L6 18 L22 32 L32 12 L42 32 L58 18 L56 46 Z"/><rect x="8" y="49" width="48" height="7" rx="2"/></svg><span>images/avatar.png</span></div>
+    <img src="images/avatar.png" alt="Аватар Короля" onerror="this.remove()">
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <span class="eyebrow">Обо мне</span>
+    <h2>Кто такой Король</h2>
+    <p>Я учу Python и делаю проекты для удовольствия и для знакомых. Мне нравятся приложения, которые что-то делают с экраном или помогают учиться, и я довожу их до готовой версии, которую можно запустить.</p>
+    <p style="margin-top:12px">Подробнее о жизни и процессе пишу в канале с био, а новые проекты показываю в канале с проектами.</p>
+  </div>
+  <ul class="facts">
+    <li><b>Что делаю</b>Приложения для Windows и Android, веб-сайты</li>
+    <li><b>Чем пользуюсь</b>Python, Kotlin, VS Code, Android Studio, Cloudflare</li>
+    <li><b>Сейчас</b>Развиваю Screen Seasons и Korol's translate</li>
+  </ul>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Проекты</span><h2>Что я сделал</h2><p>Три проекта: приложение для компьютера, приложение для телефона и веб-сайт.</p></div>
+  <div class="projects">
+
+    <article class="project">
+      <div>
+        <h3>Screen Seasons</h3>
+        <div class="tags"><span class="tag">Windows</span><span class="tag">Python</span><span class="tag">PySide6</span></div>
+        <p>Приложение для компьютера, которое добавляет снег на рабочий стол. Снег падает, ложится на верхние кромки окон и на панель задач, а если окно сдвинуть или свернуть, он осыпается вниз.</p>
+        <ul>
+          <li>из снега можно катать комья и собирать снеговика</li>
+          <li>снегоуборщик расчищает панель задач</li>
+          <li>есть осень: падают листья, их убирает дворник</li>
+        </ul>
+        <a class="btn" href="cases.html#screen-seasons">Читать кейс</a>
+      </div>
+      <figure class="shot "><span class="ph">images/screen-seasons-1.png</span><img src="images/screen-seasons-1.png" alt="Screen Seasons: снег на окнах" loading="lazy" onerror="this.remove()"></figure>
+      <div class="shots">
+        <figure class="shot "><span class="ph">images/screen-seasons-2.png</span><img src="images/screen-seasons-2.png" alt="Screen Seasons: снеговик и снегоуборщик" loading="lazy" onerror="this.remove()"></figure>
+        <figure class="shot "><span class="ph">images/screen-seasons-3.png</span><img src="images/screen-seasons-3.png" alt="Screen Seasons: осень" loading="lazy" onerror="this.remove()"></figure>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Korol's translate</h3>
+        <div class="tags"><span class="tag">Android</span><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span></div>
+        <p>Приложение для телефона, чтобы учить английские слова. Переводит слово, сохраняет его в личный словарь и помогает закреплять в тренировках.</p>
+        <ul>
+          <li>перевод с примерами</li>
+          <li>личный словарь</li>
+          <li>тренировки и статистика прогресса</li>
+        </ul>
+        <a class="btn" href="cases.html#korols-translate">Читать кейс</a>
+      </div>
+      <figure class="shot "><span class="ph">images/words-app-1.png</span><img src="images/words-app-1.png" alt="Korol's translate: главный экран" loading="lazy" onerror="this.remove()"></figure>
+      <div class="shots phones">
+        <figure class="shot tall"><span class="ph">images/words-app-2.png</span><img src="images/words-app-2.png" alt="Korol's translate: словарь" loading="lazy" onerror="this.remove()"></figure>
+        <figure class="shot tall"><span class="ph">images/words-app-3.png</span><img src="images/words-app-3.png" alt="Korol's translate: тренировка" loading="lazy" onerror="this.remove()"></figure>
+        <figure class="shot tall"><span class="ph">images/words-app-4.png</span><img src="images/words-app-4.png" alt="Korol's translate: статистика" loading="lazy" onerror="this.remove()"></figure>
+      </div>
+    </article>
+
+    <article class="project" id="secret-santa">
+      <div>
+        <h3>Тайный Санта</h3>
+        <div class="tags"><span class="tag done">Готовый проект</span><span class="tag">Веб-сайт</span><span class="tag">Full-stack</span><span class="tag">Cloudflare</span></div>
+        <p>Веб-приложение для организации анонимного обмена подарками. Организатор создаёт комнату и раздаёт друзьям PIN, участники заполняют анкеты с пожеланиями, а когда все готовы, каждому достаётся анкета другого участника.</p>
+        <ul>
+          <li>система анкет участников</li>
+          <li>комнаты по 6-значному PIN, лобби и автоматическая жеребьёвка</li>
+          <li>данные хранятся в базе и удаляются в день окончания игры</li>
+          <li>работает в браузере с телефона, ничего устанавливать не нужно</li>
+        </ul>
+        <div class="cta">
+          <a class="btn fill" href="https://tainy-santa.umerkin1906.workers.dev" target="_blank" rel="noopener">Открыть проект ↗</a>
+          <a class="btn" href="cases.html#secret-santa">Читать кейс</a>
+        </div>
+      </div>
+      <figure class="shot auto"><img src="images/secret-santa-1.png" alt="Тайный Санта: вход по PIN и создание комнаты" loading="lazy"></figure>
+      <div class="shots ui">
+        <figure class="shot auto"><img src="images/secret-santa-2.png" alt="Тайный Санта: создание комнаты и выбор дат" loading="lazy"></figure>
+        <figure class="shot auto"><img src="images/secret-santa-3.png" alt="Тайный Санта: экран организатора с PIN-кодом" loading="lazy"></figure>
+        <figure class="shot auto"><img src="images/secret-santa-4.png" alt="Тайный Санта: анкета участника" loading="lazy"></figure>
+        <figure class="shot auto"><img src="images/secret-santa-5.png" alt="Тайный Санта: лобби с участниками" loading="lazy"></figure>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<section id="cases"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Кейсы</span><h2>Как это делалось</h2><p>Задача, решение и результат по каждому проекту.</p></div>
+  <a class="btn fill" href="cases.html">Открыть кейсы</a>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Контакты</span><h2>Где меня найти</h2></div>
+  <div class="links">
+    <a class="link-card" href="https://t.me/+gYoit9YmW7FiNDUy" target="_blank" rel="noopener"><h3>Канал с проектами <span class="arrow">↗</span></h3><p>Новые приложения, обновления и скриншоты.</p></a>
+    <a class="link-card" href="https://t.me/+JXjqRu-ye1VlY2Zi" target="_blank" rel="noopener"><h3>Канал с био <span class="arrow">↗</span></h3><p>Обо мне, мысли и процесс.</p></a>
+    <a class="link-card" href="https://t.me/noname_danger" target="_blank" rel="noopener"><h3>@noname_danger <span class="arrow">↗</span></h3><p>Личные сообщения в Telegram.</p></a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div>© <span data-year>2026</span> Король</div>
+  <div><a href="https://t.me/+gYoit9YmW7FiNDUy" target="_blank" rel="noopener">Канал с проектами</a><a href="https://t.me/+JXjqRu-ye1VlY2Zi" target="_blank" rel="noopener">Канал с био</a><a href="privacy.html">Политика конфиденциальности</a></div>
+</div></footer>
+<script src="js/main.js"></script>
+</body></html>

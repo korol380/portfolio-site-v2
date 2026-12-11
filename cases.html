@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кейсы: Король</title>
+<meta name="description" content="Кейсы Короля: Screen Seasons, Korol's translate и Тайный Санта.">
+<meta property="og:title" content="Кейсы: Король">
+<meta property="og:description" content="Кейсы Короля: Screen Seasons, Korol's translate и Тайный Санта.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/avatar.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M8 46 L6 18 L22 32 L32 12 L42 32 L58 18 L56 46 Z"/><rect x="8" y="49" width="48" height="7" rx="2"/></svg>Король</a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Меню">Меню</button>
+  <nav>
+    <a href="index.html#about">Обо мне</a>
+    <a href="index.html#projects">Проекты</a>
+    <a href="cases.html" aria-current="page">Кейсы</a>
+    <a href="index.html#contacts">Контакты</a>
+    <a class="btn fill" href="https://t.me/noname_danger" target="_blank" rel="noopener">Написать в TG</a>
+  </nav>
+</div></header>
+
+<main><div class="wrap">
+<div class="page-title"><span class="eyebrow">Кейсы</span><h1 style="font-size:clamp(2rem,5vw,3.2rem)">Разбор проектов</h1></div>
+<article class="case" id="screen-seasons">
+  <h2>Screen Seasons</h2><div class="tags" style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag">Windows</span><span class="tag">Python</span><span class="tag">PySide6</span><span class="tag">Win32 API</span></div>
+  <div class="case-grid"><h3>Задача</h3><div><p style="color:var(--text);opacity:.88">Сделать компьютерный рабочий стол живее: чтобы по экрану шёл снег и вёл себя как настоящий, а не просто падал поверх.</p></div><h3>Решение</h3><div><p style="color:var(--text);opacity:.88">Прозрачный оверлей поверх экрана. Приложение отслеживает окна и панель задач через Win32 API в порядке слоёв Windows, строит высоту сугроба вдоль кромки каждого окна и осыпает снег, когда окно двигают, сворачивают или закрывают. Сезоны сделаны отдельными модулями, поэтому добавлять новые легко.</p></div><h3>Что умеет</h3><div><p style="color:var(--text);opacity:.88">Снег на окнах и панели задач, снежные комья и снеговик из трёх комьев, снегоуборщик, осень с листьями и дворником, иконка в трее с паузой и выходом.</p></div><h3>Что дальше</h3><div><p style="color:var(--text);opacity:.88">Весна и лето, настройки, готовое приложение одним файлом.</p></div></div><div class="shots"><figure class="shot "><span class="ph">images/screen-seasons-1.png</span><img src="images/screen-seasons-1.png" alt="Screen Seasons: снег на окнах" loading="lazy" onerror="this.remove()"></figure><figure class="shot "><span class="ph">images/screen-seasons-2.png</span><img src="images/screen-seasons-2.png" alt="Screen Seasons: снеговик" loading="lazy" onerror="this.remove()"></figure><figure class="shot "><span class="ph">images/screen-seasons-3.png</span><img src="images/screen-seasons-3.png" alt="Screen Seasons: осень" loading="lazy" onerror="this.remove()"></figure></div></article>
+<article class="case" id="korols-translate">
+  <h2>Korol's translate</h2><div class="tags" style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag">Android</span><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span></div>
+  <div class="case-grid"><h3>Задача</h3><div><p style="color:var(--text);opacity:.88">Сделать приложение для телефона, где можно быстро перевести английское слово и потом выучить его.</p></div><h3>Решение</h3><div><p style="color:var(--text);opacity:.88">Экран перевода с примерами, личный словарь с поиском, редактированием и удалением слов, режим тренировки и статистика прогресса. Словарь хранится на телефоне.</p></div><h3>Результат</h3><div><p style="color:var(--text);opacity:.88">Рабочая сборка под Android, на которой я проверяю идеи и допиливаю интерфейс.</p></div><h3>Что дальше</h3><div><p style="color:var(--text);opacity:.88">Больше режимов тренировки и публикация приложения.</p></div></div><div class="shots phones"><figure class="shot tall"><span class="ph">images/words-app-1.png</span><img src="images/words-app-1.png" alt="Главный экран" loading="lazy" onerror="this.remove()"></figure><figure class="shot tall"><span class="ph">images/words-app-2.png</span><img src="images/words-app-2.png" alt="Словарь" loading="lazy" onerror="this.remove()"></figure><figure class="shot tall"><span class="ph">images/words-app-3.png</span><img src="images/words-app-3.png" alt="Тренировка" loading="lazy" onerror="this.remove()"></figure><figure class="shot tall"><span class="ph">images/words-app-4.png</span><img src="images/words-app-4.png" alt="Статистика" loading="lazy" onerror="this.remove()"></figure></div></article>
+<article class="case" id="secret-santa">
+  <h2>Тайный Санта</h2><div class="tags" style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag done">Готовый проект</span><span class="tag">Веб-сайт</span><span class="tag">Full-stack</span><span class="tag">Cloudflare</span><span class="tag">База данных</span></div>
+  <div class="case-grid"><h3>Задача</h3><div><p style="color:var(--text);opacity:.88">Сделать удобный инструмент для игры в тайного Санту между друзьями, одноклассниками или коллегами. Участникам не нужно ничего устанавливать, а организатору не нужно собирать пожелания в личных сообщениях: всё делается в браузере, в первую очередь с телефона.</p></div><h3>Решение</h3><div><p style="color:var(--text);opacity:.88">Full-stack веб-приложение. Организатор создаёт комнату, выбирает даты начала и конца игры и получает 6-значный PIN, как в Kahoot, и ссылку для друзей. Сам организатор в игре не участвует. Участники заходят по PIN, заполняют анкету (имя, увлечения, желание) и попадают в лобби с таблицей участников. Когда все, минимум трое, нажимают «Я готов(а)», жеребьёвка запускается сама: после анимации «путаем анкеты» каждый получает анкету другого участника. Комнаты и анкеты хранятся в базе данных, сайт размещён на Cloudflare.</p></div><h3>Что умеет</h3><div><p style="color:var(--text);opacity:.88">Сбор анкет с пожеланиями к подаркам, лобби со статусом готовности каждого участника, автоматическая жеребьёвка, копирование PIN и ссылки одной кнопкой, удаление комнаты организатором. В последний день игры комната удаляется из базы вместе со всеми анкетами, чтобы личные данные не хранились дольше нужного.</p></div><h3>Результат</h3><div><p style="color:var(--text);opacity:.88">Готовый работающий сайт, который открывается по ссылке с любого устройства. <a href="https://tainy-santa.umerkin1906.workers.dev" target="_blank" rel="noopener" style="color:var(--gold)">Открыть проект ↗</a></p></div></div>
+  <div class="shots ui"><figure class="shot auto"><img src="images/secret-santa-1.png" alt="Тайный Санта: вход по PIN и создание комнаты" loading="lazy"></figure><figure class="shot auto"><img src="images/secret-santa-2.png" alt="Тайный Санта: создание комнаты и выбор дат" loading="lazy"></figure><figure class="shot auto"><img src="images/secret-santa-3.png" alt="Тайный Санта: экран организатора с PIN-кодом" loading="lazy"></figure><figure class="shot auto"><img src="images/secret-santa-4.png" alt="Тайный Санта: анкета участника" loading="lazy"></figure><figure class="shot auto"><img src="images/secret-santa-5.png" alt="Тайный Санта: лобби с участниками" loading="lazy"></figure></div></article>
+<p style="padding-bottom:64px"><a class="btn" href="https://t.me/+gYoit9YmW7FiNDUy" target="_blank" rel="noopener">Следить за новыми проектами</a></p>
+</div></main>
+<footer><div class="wrap">
+  <div>© <span data-year>2026</span> Король</div>
+  <div><a href="https://t.me/+gYoit9YmW7FiNDUy" target="_blank" rel="noopener">Канал с проектами</a><a href="https://t.me/+JXjqRu-ye1VlY2Zi" target="_blank" rel="noopener">Канал с био</a><a href="privacy.html">Политика конфиденциальности</a></div>
+</div></footer>
+<script src="js/main.js"></script>
+</body></html>
